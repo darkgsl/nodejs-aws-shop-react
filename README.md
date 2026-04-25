@@ -36,3 +36,15 @@ Runs tests in console, in browser or with coverage.
 ### `lint`, `prettier`
 
 Runs linting and formatting for all files in `src` folder.
+
+
+## Task 2
+
+### Links
+
+CloudFront URL:  
+https://d1fbrtxmhfpk6d.cloudfront.net
+
+S3 Website URL:  
+http://aws-cloud-dev-darkgsl.s3-website.eu-north-1.amazonaws.com  
+Direct S3 access is restricted and returns 403 Access Denied.
