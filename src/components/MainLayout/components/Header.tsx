@@ -30,10 +30,11 @@ export default function Header() {
           <Link
             component={RouterLink}
             sx={{ color: "inherit" }}
+ 
             underline="none"
             to="/"
           >
-            My Store!
+            HEllo!! my first web app
           </Link>
         </Typography>
 
